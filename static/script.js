@@ -1,5 +1,5 @@
 /**
- * CropSense – Frontend Logic
+ * NextCrop – Frontend Logic
  * ===========================
  * Handles form submission, validation, AJAX prediction request,
  * result display, and error handling.
